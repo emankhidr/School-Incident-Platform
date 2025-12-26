@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <title>School Incident Platform - Incidents</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap CSS -->
+  <link rel="stylesheet" href="../css/bootstrap.min.css">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="../css/all.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg fixed-top navbar-dark" style="background-color: var(--main-color);">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="../index.html">
+        <i class="fas fa-school me-2" style="color: var(--main-white);"></i>
+        School Platform
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="../index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link active" href="incidents.html">Incidents</a></li>
+          <li class="nav-item"><a class="nav-link" href="solutions.html">Solutions</a></li>
+          <li class="nav-item"><a class="nav-link" href="dashboard.html">Dashboard</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <header class="hero-section py-5" style="background-color: #f1f3f6; padding-top:100px;">
+    <div class="container text-center">
+      <h1 class="mb-4">Reported School Incidents</h1>
+      <p class="lead">
+        Track and manage all incidents reported within the school. Click any card for details and follow-up actions.
+      </p>
+    </div>
+  </header>
+
+  <!-- Incidents Cards -->
+  <section class="py-5">
+    <div class="container">
+      <div class="row g-4">
+
+        <!-- Card 1 -->
+        <div class="col-md-4">
+          <div class="card shadow-sm ">
+            <img src="../images/water lacing.jpg" class="card-img-top" alt="Water Leakage">
+            <div class="card-body">
+              <h5 class="card-title">Water Leakage</h5>
+              <p class="card-text">Water leakage reported in the 2nd floor hallway.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="col-md-4">
+          <div class="card shadow-sm">
+            <img src="../images/Electrical_hazards.jpg" class="card-img-top" alt="Electrical Hazard">
+            <div class="card-body">
+              <h5 class="card-title">Electrical Hazard</h5>
+              <p class="card-text">Exposed wires in the science lab creating risk of electric shock.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="col-md-4">
+          <div class="card shadow-sm ">
+            <img src="../images/Ceiling Collapse.jpg" class="card-img-top" alt="Ceiling Collapse">
+            <div class="card-body">
+              <h5 class="card-title">Ceiling Collapse</h5>
+              <p class="card-text">Ceiling damage observed in the auditorium after heavy rain.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="col-md-4">
+          <div class="card shadow-sm">
+            <img src="../images/fire-accident.jpg" class="card-img-top" alt="Fire Incident">
+            <div class="card-body">
+              <h5 class="card-title">Fire Incident</h5>
+              <p class="card-text">Minor fire reported in the kitchen area, handled quickly.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 5 -->
+        <div class="col-md-4">
+          <div class="card shadow-sm ">
+            <img src="../images/medical-emergencies-in-school.jpg" class="card-img-top" alt="Medical Emergency">
+            <div class="card-body">
+              <h5 class="card-title">Medical Emergency</h5>
+              <p class="card-text">A student fainted and requires immediate attention from the medical team.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 6 -->
+        <div class="col-md-4">
+          <div class="card shadow-sm h-100">
+            <img src="../images/Broken Furniture.jpg" class="card-img-top" alt="Broken Furniture">
+            <div class="card-body">
+              <h5 class="card-title">Broken Furniture</h5>
+              <p class="card-text">Chairs and tables broken in classroom 3B.</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="custom-footer py-4" style="background-color: var(--main-color); color: var(--main-white);">
+    <div class="container d-flex justify-content-between align-items-center">
+      <div>
+        <h5>School Platform</h5>
+        <p>All incidents are reported and tracked in real time for efficient response.</p>
+      </div>
+      <div class="text-end">
+        <p class="mb-2">© 2025 School Platform. All Rights Reserved.</p>
+        <div class="social-icons">
+          <a href="#" target="_blank"><i class="fab fa-facebook-f me-2" style="color: var(--main-white);"></i></a>
+          <a href="#" target="_blank"><i class="fab fa-twitter me-2" style="color: var(--main-white);"></i></a>
+          <a href="#" target="_blank"><i class="fab fa-instagram me-2" style="color: var(--main-white);"></i></a>
+          <a href="#" target="_blank"><i class="fab fa-linkedin-in" style="color: var(--main-white);"></i></a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- JS -->
+  <script src="../js/bootstrap.bundle.min.js"></script>
+  <script src="../js/main.js"></script>
+
+</body>
+
+</html>

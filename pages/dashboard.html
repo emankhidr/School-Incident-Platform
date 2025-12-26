@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>School Incident Platform - Dashboard</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap CSS -->
+  <link rel="stylesheet" href="../css/bootstrap.min.css">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="../css/all.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg fixed-top navbar-dark" style="background-color: var(--main-color);">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="../index.html">
+        <i class="fas fa-school me-2" style="color: var(--main-white);"></i>
+        School Platform
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="../index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="incidents.html">Incidents</a></li>
+          <li class="nav-item"><a class="nav-link" href="solutions.html">Solutions</a></li>
+          <li class="nav-item"><a class="nav-link active" href="dashboard.html">Dashboard</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <header class="hero-section py-5" style="padding-top:100px;">
+    <div class="container text-center">
+      <h1>School Incident Dashboard</h1>
+      <p>Manage incidents, track response time, and monitor your team in real-time.</p>
+    </div>
+  </header>
+
+  <!-- Dashboard Overview -->
+  <section class="py-5">
+    <div class="container">
+      <h2 class="text-center mb-4" style="color: var(--main-color);">Dashboard Overview</h2>
+      <div class="row g-4 text-center">
+        <div class="col-md-3">
+          <div class="card1 shadow-sm p-4">
+            <i class="fas fa-bullhorn fa-2x mb-2" style="color: var(--main-color);"></i>
+            <h5>Total Reports</h5>
+            <p id="total-reports">0</p>
+          </div>
+        </div>
+        <div class="col-md-3">
+          <div class="card1 shadow-sm p-4">
+            <i class="fas fa-tools fa-2x mb-2" style="color: var(--main-color);"></i>
+            <h5>Resolved Reports</h5>
+            <p id="resolved-reports">0</p>
+          </div>
+        </div>
+        <div class="col-md-3">
+          <div class="card1 shadow-sm p-4">
+            <i class="fas fa-clock fa-2x mb-2" style="color: var(--main-color);"></i>
+            <h5>Average Response</h5>
+            <p id="avg-response">0 min</p>
+          </div>
+        </div>
+        <div class="col-md-3">
+          <div class="card1 shadow-sm p-4">
+            <i class="fas fa-users fa-2x mb-2" style="color: var(--main-color);"></i>
+            <h5>Active Staff</h5>
+            <p id="active-staff">0</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Incident List -->
+  <section class="py-5 bg-light">
+    <div class="container">
+      <h2 class="text-center mb-4" style="color: var(--main-color);">Recent Incidents</h2>
+      <div class="table-responsive">
+        <table class="table table-hover text-center" id="incidents-table">
+          <thead class="table-dark">
+            <tr>
+              <th>#</th>
+              <th>Type</th>
+              <th>Description</th>
+              <th>Location</th>
+              <th>Status</th>
+              <th>Reported Time</th>
+            </tr>
+          </thead>
+          <tbody>
+            <!-- JS will populate -->
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="py-4" style="background-color: var(--main-color); color: var(--main-white);">
+    <div class="container d-flex justify-content-between align-items-center">
+      <p class="mb-0">© 2025 School Platform. All Rights Reserved.</p>
+      <div>
+        <a href="#" target="_blank"><i class="fab fa-facebook-f me-2" style="color: var(--main-white);"></i></a>
+        <a href="#" target="_blank"><i class="fab fa-twitter me-2" style="color: var(--main-white);"></i></a>
+        <a href="#" target="_blank"><i class="fab fa-instagram me-2" style="color: var(--main-white);"></i></a>
+        <a href="#" target="_blank"><i class="fab fa-linkedin-in" style="color: var(--main-white);"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- JS -->
+  <script src="../js/bootstrap.bundle.min.js"></script>
+  <script>
+    // Dynamic Dashboard Data
+    const incidents = [
+      {type:'Medical Emergency', description:'Student fainted', location:'Classroom 2B', status:'Open', time:'09:15'},
+      {type:'Electrical Hazard', description:'Exposed wires', location:'Science Lab', status:'Resolved', time:'08:50'},
+      {type:'Water Leakage', description:'Leak in 2nd floor hallway', location:'2nd Floor', status:'Open', time:'10:05'},
+      {type:'Fire Incident', description:'Kitchen minor fire', location:'Kitchen', status:'Resolved', time:'11:20'},
+      {type:'Broken Furniture', description:'Chairs broken in 3B', location:'Classroom 3B', status:'Open', time:'12:00'},
+    ];
+
+    function updateDashboard() {
+      document.getElementById('total-reports').textContent = incidents.length;
+      document.getElementById('resolved-reports').textContent = incidents.filter(i => i.status==='Resolved').length;
+      document.getElementById('avg-response').textContent = Math.floor(Math.random()*15 +5) + ' min';
+      document.getElementById('active-staff').textContent = 5;
+      
+      const tbody = document.querySelector('#incidents-table tbody');
+      tbody.innerHTML = '';
+      incidents.forEach((i, index) => {
+        const tr = document.createElement('tr');
+        tr.innerHTML = `
+          <td>${index+1}</td>
+          <td>${i.type}</td>
+          <td>${i.description}</td>
+          <td>${i.location}</td>
+          <td>${i.status}</td>
+          <td>${i.time}</td>
+        `;
+        tbody.appendChild(tr);
+      });
+    }
+
+    // Initial load
+    updateDashboard();
+  </script>
+</body>
+</html>
